@@ -48,9 +48,9 @@ We're a team of six B.Tech Computer Science students driven by curiosity, creati
 **Project #1** `🟡 in progress`
 Project description goes here — explain what the project does and the problem it solves.
 
-`Tech 1` `Tech 2` `Tech 3`
+`python` `pandas` `XGBoost`
 
-`███████░░░░░░░░░░░░░` **35%**
+`█░░░░░░░░░░░░` **10%**
 
 </td></tr>
 </table>
